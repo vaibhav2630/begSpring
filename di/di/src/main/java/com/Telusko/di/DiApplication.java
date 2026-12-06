@@ -15,9 +15,5 @@ public class DiApplication {
 		System.out.println("hi");
 	}
 
-	@GetMapping("/hello")
-	public String sayHello() {
-		return "helloworld";
-	}
 
 }
