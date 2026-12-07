@@ -12,6 +12,8 @@ public class controller {
     alien a;
     @Autowired
     spaceShip s;
+    @Autowired 
+    planet p;
     @GetMapping("/hello")
     public String[] sayHello() {
         String[] arr=new String[3];
@@ -21,5 +23,9 @@ public class controller {
         arr[2]="Hello, World! chacchiiiiiiiiiiiii********Chaccha";
 
         return arr;
+    }
+    @GetMapping ("/planet")
+    public String getPlanet(){
+        return p.getPlanet();
     }
 }
